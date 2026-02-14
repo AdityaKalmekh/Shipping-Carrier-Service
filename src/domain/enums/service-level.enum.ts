@@ -1,0 +1,6 @@
+export enum ServiceLevel {
+  GROUND = 'GROUND',
+  TWO_DAY = 'TWO_DAY',
+  NEXT_DAY = 'NEXT_DAY',
+  INTERNATIONAL = 'INTERNATIONAL'
+}
